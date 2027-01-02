@@ -1,18 +1,14 @@
 where();
-/***  {after 29 restrict_domain2;}***/
 
 /** ========================================================================
 Uses functions
 ========================================================================**/
 
 clear_event(Schroeder_Bernstein);
-/***  after 29 restrict_domain2;***/
 
 exp_limit[0] = 200000;
-/***  {59;done}***/
 
 proof_stepping[0]=0;
-/***  {60;done}***/
 
 theorem Schroeder_Bernstein (
                              tau:type;
@@ -39,4 +35,3 @@ theorem Schroeder_Bernstein (
           show(usef(x2)){x1=x2};
           show(not(usef(x1));not(usef(x2))){x1=x2}}}
     }};
-/***  event 30 max_exps 41703 net_exps 253 rules 663916***/
